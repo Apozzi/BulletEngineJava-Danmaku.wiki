@@ -1,1 +1,1 @@
-Damaku game engine created in java.
+Danmaku game engine created in java.
